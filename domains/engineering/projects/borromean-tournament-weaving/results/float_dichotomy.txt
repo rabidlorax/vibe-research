@@ -1,0 +1,32 @@
+=== PART 1: Odd-k Alternating Circulant Tournament Cloths ===
+k= 3 | max_warp_F=2 | max_weft_F=2 | avg_F=1.50000 (theory k/(k-1)=1.50000) | shafts=6 | transitive_bound=5
+k= 5 | max_warp_F=2 | max_weft_F=2 | avg_F=1.25000 (theory k/(k-1)=1.25000) | shafts=10 | transitive_bound=9
+k= 7 | max_warp_F=2 | max_weft_F=2 | avg_F=1.16667 (theory k/(k-1)=1.16667) | shafts=14 | transitive_bound=13
+k= 9 | max_warp_F=2 | max_weft_F=2 | avg_F=1.12500 (theory k/(k-1)=1.12500) | shafts=18 | transitive_bound=17
+k=11 | max_warp_F=2 | max_weft_F=2 | avg_F=1.10000 (theory k/(k-1)=1.10000) | shafts=22 | transitive_bound=21
+k=21 | max_warp_F=2 | max_weft_F=2 | avg_F=1.05000 (theory k/(k-1)=1.05000) | shafts=42 | transitive_bound=41
+k=51 | max_warp_F=2 | max_weft_F=2 | avg_F=1.02000 (theory k/(k-1)=1.02000) | shafts=102 | transitive_bound=101
+
+=== PART 2: Exhaustive Check of k=4 Strong Tournament (Plain-Weave Layers) ===
+Checked all 630 distinct circular layer interleavings (all internal phases equivalent up to layer swap).
+F=2 warp-feasible interleavings: 0 | F=2 weft-feasible interleavings: 0
+Minimum achievable max float for k=4: max_warp_F=3, max_weft_F=3
+
+=== PART 3: Closed-Form Blow-Ups C_m[T_q] for Odd m >= 3 (k = m * q) ===
+k= 6 = C_3[T_2] | max_warp_F=2 | max_weft_F=2 | avg_F=1.50000 | shafts=12
+k= 9 = C_3[T_3] | max_warp_F=2 | max_weft_F=2 | avg_F=1.50000 | shafts=18
+k=12 = C_3[T_4] | max_warp_F=2 | max_weft_F=2 | avg_F=1.50000 | shafts=24
+k=10 = C_5[T_2] | max_warp_F=2 | max_weft_F=2 | avg_F=1.25000 | shafts=20
+k=20 = C_5[T_4] | max_warp_F=2 | max_weft_F=2 | avg_F=1.25000 | shafts=40
+k=14 = C_7[T_2] | max_warp_F=2 | max_weft_F=2 | avg_F=1.16667 | shafts=28
+k=18 = C_9[T_2] | max_warp_F=2 | max_weft_F=2 | avg_F=1.12500 | shafts=36
+
+=== PART 4: Universal Power-of-2 Atom (k=8 Punctured Z_9 & Blow-Ups k=8q) ===
+Exhaustive scan of all 5,040 cyclic length-8 permutations on punctured Z_9:
+  Self-bit-agnostic F=2 permutations found: 4
+  Canonical atom sequence: (0, 1, 2, 5, 6, 7, 3, 4)
+  Blow-up q=1 (k= 8) | max_warp_F=2 | max_weft_F=2 | avg_F=1.33333 | shafts=16
+  Blow-up q=2 (k=16) | max_warp_F=2 | max_weft_F=2 | avg_F=1.33333 | shafts=32
+  Blow-up q=4 (k=32) | max_warp_F=2 | max_weft_F=2 | avg_F=1.33333 | shafts=64
+  Blow-up q=8 (k=64) | max_warp_F=2 | max_weft_F=2 | avg_F=1.33333 | shafts=128
+

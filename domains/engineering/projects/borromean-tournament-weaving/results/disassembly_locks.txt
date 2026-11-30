@@ -1,0 +1,17 @@
+=== PART 1: Exhaustive Tournament Threshold Locks & Connectivity (k = 3..6) ===
+k=3 (all 8 tournaments, 2 strong) | pure_t1(Brunnian)=2 | pure_t2=0 | max_kappa=1 | max_pieces_on_1_del=2 | max_pieces_on_2_del(kappa>=2)=0
+k=4 (all 64 tournaments, 24 strong) | pure_t1(Brunnian)=0 | pure_t2=0 | max_kappa=1 | max_pieces_on_1_del=3 | max_pieces_on_2_del(kappa>=2)=0
+k=5 (all 1024 tournaments, 544 strong) | pure_t1(Brunnian)=0 | pure_t2=0 | max_kappa=2 | max_pieces_on_1_del=4 | max_pieces_on_2_del(kappa>=2)=3
+k=6 (all 32768 tournaments, 22320 strong) | pure_t1(Brunnian)=0 | pure_t2=0 | max_kappa=2 | max_pieces_on_1_del=5 | max_pieces_on_2_del(kappa>=2)=4
+
+=== PART 2: Exhaustive Individual-Thread Critical Cohesion (Satin Fragility) ===
+2x2 (all 16 matrices): critically_cohesive=2, non_permutation_exceptions=0
+2x3 (all 64 matrices): critically_cohesive=0, non_permutation_exceptions=0
+2x4 (all 256 matrices): critically_cohesive=0, non_permutation_exceptions=0
+2x5 (all 1024 matrices): critically_cohesive=0, non_permutation_exceptions=0
+3x3 (all 512 matrices): critically_cohesive=12, non_permutation_exceptions=0
+3x4 (all 4096 matrices): critically_cohesive=0, non_permutation_exceptions=0
+3x5 (all 32768 matrices): critically_cohesive=0, non_permutation_exceptions=0
+4x4 (all 65536 matrices): critically_cohesive=48, non_permutation_exceptions=0
+4x5 (all 1048576 matrices): critically_cohesive=0, non_permutation_exceptions=0
+5x5 (all 33554432 matrices via exact row-0 symmetry): critically_cohesive=240 (= 2 * 5!), non_permutation_exceptions=0
