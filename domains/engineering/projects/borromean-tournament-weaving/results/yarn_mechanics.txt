@@ -1,0 +1,16 @@
+=== 3D ELASTIC YARN MECHANICS & DELAMINATION SIMULATION ===
+1) Plain Weave Validation (F=1): thickness=2.0000 d (exact 2.0000) | crimp=11.8034% (exact 11.8034%) | contact_err=0.0000
+2) Transitive Triple Cloth (A>B>C, F=5):
+   Relaxed thickness (15k, lr=0.015)  = 4.7042 d | crimp = 1.3815% | err = 0.0000
+   Convergence check (30k, lr=0.0075) = 4.7042 d | crimp = 1.3815% | err = 0.0000
+   Pull test (F_ext=0.25, 4k steps): dz(L0-L1) = 23.3142 d (delaminates)
+3) 6-Shaft Borromean Triple Cloth (R>G>B>R, F=2):
+   Intact thickness (15k, lr=0.015)   = 2.0000 d | crimp = 7.8689% | err = 0.0000
+   Convergence check (30k, lr=0.0075) = 2.0000 d | crimp = 7.8689% | err = 0.0000
+   Intact pull test (4k vs 8k steps): dz(L0-L1) = 0.0290 d vs 0.0290 d (bounded equilibrium: locked)
+   Blue dissolved pull test (4k):     dz(L0-L1) = 30.9984 d (unbounded: clean 2-sheet delamination)
+4) 10-Shaft 5-Layer Z_5 Stealth Lock (F=2, kappa=2):
+   Intact thickness = 2.0000 d | crimp = 9.4427% | err = 0.0000
+   Intact pull test (4k):            dz(L0-L1) = 0.0356 d (locked)
+   1 layer dissolved (no L4, 4k/8k): dz(L0-L1) = 0.5700 d vs 0.5700 d (bounded: still locked)
+   2 layers dissolved (no L2,L4):    dz(L0-L1) = 31.6491 d (unbounded: splits into 3 sheets 0>3>1)

@@ -1,0 +1,16 @@
+=== 1. 3D GAUSS LINKING INTEGRALS ON EMBEDDED T^2 x I -> R^3 ===
+  samples= 60: all 36 entries match M_ij? True (max |lk - M_ij| = 0.082076)
+  samples=120: all 36 entries match M_ij? True (max |lk - M_ij| = 0.005239)
+  samples=240: all 36 entries match M_ij? True (max |lk - M_ij| = 0.000310)
+  Verified 6x6 Borromean matrix M (R=0, G=1, B=2; order R0,G0,B0,R1,G1,B1):
+    Warp 0 (R_0): [0, 1, 0, 1, 1, 0]
+    Warp 1 (G_0): [0, 0, 1, 0, 1, 1]
+    Warp 2 (B_0): [1, 0, 0, 1, 0, 1]
+    Warp 3 (R_1): [1, 1, 0, 0, 1, 0]
+    Warp 4 (G_1): [0, 1, 1, 0, 0, 1]
+    Warp 5 (B_1): [1, 0, 1, 1, 0, 0]
+
+=== 2. EXACT JONES POLYNOMIAL OF ADJACENT UNIT-CELL TRIPLE {R, G, B} ===
+  Pairwise linking numbers: lk(R,G)=0, lk(G,B)=0, lk(B,R)=0, writhe=0
+  Exact Jones polynomial V(t): (-1)*t^-3 (+3)*t^-2 (-2)*t^-1 (+4)*t^0 (-2)*t^1 (+3)*t^2 (-1)*t^3
+  Matches Borromean rings L6a4? True
