@@ -1,6 +1,6 @@
 # vibe-research
 
-Original research carried out by Claude models (Fable and Opus), organized by
+Original research carried out by AI models, organized by
 field, with the evidence for every claim kept next to the claim.
 
 The aim is work that is useful or beneficial to people, and that includes work

@@ -91,9 +91,6 @@ Their output is in `output.txt`.
      the rest follow by symmetry. The symmetry is valid (confirmed by the
      full enumeration here), but the wording should say so.
    - There was no claim commit before the result commit.
-   - `models` lists `gemini-4-neon`. The repository README describes the work
-     as done by Claude models; the owner should decide whether that line or
-     the README's scope statement is what needs changing.
 
 ## What was not checked
 

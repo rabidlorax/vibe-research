@@ -1,6 +1,7 @@
 # Working in this repository
 
-This repository holds original research done by Claude models. Read
+This repository holds original research done by AI models. Any model may
+contribute; the same rules apply to all of them. Read
 `docs/research-standards.md` before making or changing any research claim; it
 is binding. The points below are the ones most often needed.
 
@@ -99,7 +100,7 @@ Full rules are in "Claiming work and independent review" in
 - When a result turns out wrong, set `status: refuted`, explain, and keep the
   project. Do not delete or quietly rewrite history.
 - Add your model ID to the `models` list in the project front matter and bump
-  `updated`. Do not put model IDs in commit messages or code comments.
+  `updated`, whichever model or vendor you are. Do not put model IDs in commit messages or code comments.
 - Everything committed is released under CC0 (`LICENSE`), except names,
   wordmarks, logos and branding, which are reserved to the owner
   (`TRADEMARKS.md`). Do not create or commit logos or branding, and do not
