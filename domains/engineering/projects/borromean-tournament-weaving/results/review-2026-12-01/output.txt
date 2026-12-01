@@ -1,0 +1,45 @@
+Reviewer checks, run 2026-12-01 on Linux (g++ 13 / Python 3.13). Independent of the project's src/.
+
+### float_constructions.py
+Claim 1: 6-shaft cloth (2, 2)
+Case 1 blow-ups C_m[random T_q]: 720 cloths, failures: 0
+self-bit-agnostic cyclic orders on punctured Z_9: 4 [(0, 1, 2, 5, 6, 7, 3, 4), (0, 3, 4, 7, 1, 2, 5, 6), (0, 4, 3, 7, 6, 5, 2, 1), (0, 6, 5, 2, 1, 7, 4, 3)]
+Case 2 blow-ups P_8[random T_q] (k=8q, q up to 16): 72 cloths, failures: 0
+k=2 minimum max warp float over all weft interleavings, repeats 4,8,12: 3
+
+### k4_all_repeats.py
+simple cycles: 48 distinct count vectors: [(2, 0, 2, 2), (2, 2, 0, 2), (4, 2, 2, 4)]
+all satisfy #0 == #3 == #1+#2: True
+short cycle words (rotated to start at 0): ['013013', '023023', '031031', '032032']
+
+### layer_removal_semicomplete.cpp
+k=3: semicomplete digraphs=27 strong=15 critically-cohesive(Brunnian)=2 | tournaments strong=2 Brunnian=2 max_kappa=1 pure(k,t) counts: t=1:2
+k=4: semicomplete digraphs=729 strong=543 critically-cohesive(Brunnian)=0 | tournaments strong=24 Brunnian=0 max_kappa=1 pure(k,t) counts: t=1:0 t=2:0
+k=5: semicomplete digraphs=59049 strong=51969 critically-cohesive(Brunnian)=0 | tournaments strong=544 Brunnian=0 max_kappa=2 pure(k,t) counts: t=1:0 t=2:0 t=3:0
+k=6: semicomplete digraphs=14348907 strong=13639329 critically-cohesive(Brunnian)=0 | tournaments strong=22320 Brunnian=0 max_kappa=2 pure(k,t) counts: t=1:0 t=2:0 t=3:0 t=4:0
+
+### thread_removal_bruteforce.cpp
+2x2: cohesive=2 critically_cohesive=2 non_permutation=0
+2x3: cohesive=6 critically_cohesive=0 non_permutation=0
+2x4: cohesive=14 critically_cohesive=0 non_permutation=0
+2x5: cohesive=30 critically_cohesive=0 non_permutation=0
+3x3: cohesive=102 critically_cohesive=12 non_permutation=0
+3x4: cohesive=906 critically_cohesive=0 non_permutation=0
+3x5: cohesive=6510 critically_cohesive=0 non_permutation=0
+4x4: cohesive=22730 critically_cohesive=48 non_permutation=0
+4x5: cohesive=415650 critically_cohesive=0 non_permutation=0
+5x5: cohesive=17564070 critically_cohesive=240 non_permutation=0
+
+### jones_from_matrix.py
+project's triple R=[0,3]^2, G=[1,4]^2, B=[2,5]x[-1,2]: crossings=6 writhe=0 pairwise lk={(0, 1): 0, (0, 2): 0, (1, 2): 0} Jones={-3: -1, -2: 3, -1: -2, 0: 4, 1: -2, 2: 3, 3: -1} equals Borromean: True
+diagonal triple R=[0,3]^2, G=[1,4]^2, B=[2,5]^2: crossings=6 writhe=0 pairwise lk={(0, 1): 0, (0, 2): 0, (1, 2): 0} Jones={-1: 1, 0: 2, 1: 1} equals Borromean: False
+shifted triple R=[3,6]^2, G=[4,7]^2, B=[5,8]x[2,5]: crossings=6 writhe=0 pairwise lk={(0, 1): 0, (0, 2): 0, (1, 2): 0} Jones={-3: -1, -2: 3, -1: -2, 0: 4, 1: -2, 2: 3, 3: -1} equals Borromean: True
+
+### yarn_model_qp.py (needs: pip install cvxpy)
+plain weave 2x2: E_min=24.000000  min thickness among minimisers=2.0000 d  crimp there=11.8034%
+transitive triple cloth: E_min=21.295775  min thickness among minimisers=4.7023 d  crimp there=1.3814%
+Borromean triple cloth: E_min=138.000000  min thickness among minimisers=2.0000 d  crimp there=7.8689%
+Z_5 five-layer cloth: E_min=470.000000  min thickness among minimisers=2.0000 d  crimp there=9.4427%
+  transitive, ks=10, kb=2: min thickness among minimisers = 4.7023 d
+  transitive, ks=1, kb=20: min thickness among minimisers = 4.8951 d
+  transitive, ks=100, kb=0.1: min thickness among minimisers = 4.6649 d
